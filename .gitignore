@@ -1,0 +1,12 @@
+# Ignorar o ambiente virtual Python
+.venv/
+venv/
+env/
+ENV/
+
+# Ignorar o cache e arquivos compilados do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+implementation-plan/
